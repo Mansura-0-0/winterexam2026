@@ -22,11 +22,7 @@ namespace WpfApp1
 
     public partial class MainWindow : Window
     {
-        // Change the type of the Robot list to match the actual base class or interface of your robot types.
-        // Based on the provided signatures, HouseHoldRobot does not inherit from WpfApp1.Robot.
-        // If all your robot types (HouseHoldRobot, DeliveryRobot, etc.) share a common base class or interface, use that type.
-        // Otherwise, you can use object or a suitable interface if available.
-
+       
         private List<object> Robot = new List<object>();
 
 
