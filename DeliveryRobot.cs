@@ -6,11 +6,7 @@ using System.Threading.Tasks;
 
 namespace WpfApp1
 {
-    //    Create a derived class named DeliveryRobot that extends Robot.
-    //Additional Members:
-    //ModeOfDelivery (Enum - DeliveryMode)
-    //MaxLoadKG(double)
-    //Override the abstract method DescribeRobot() –
+   
     public class DeliveryRobot : Robot
     {
         public enum DeliveryMode
@@ -43,31 +39,12 @@ namespace WpfApp1
         {
             return $"Delivery Robot Name: {RobotName}";
         }
-        //        Add a new method to DeliveryRobot named DownloadSkill.This will take a
-
-
-        public void DownloadSkill(HouseholdSkill skill)
-        {
-            // This method is not applicable for DeliveryRobot
-
-            throw new NotImplementedException("DownloadSkill method is not applicable for DeliveryRobot.");
-
-
-            //HouseholdSkill enum as a parameter and add it to the list of skills for the robot.
-
-            //Applying this method to 2 of the household robots. This involves editing the code above
-
-
-
-            //• Add Gardening to GardenMate
-            //• Add Cooking and Laundry to Housemate 3000.
-            //Also amend the constructor for Household robot so that all Household robots have
-            //Cleaning added as a skill by using the DownloadSkill method.
+               
 
 
 
 
-        }
+        
 
     }
 }

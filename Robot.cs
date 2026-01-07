@@ -8,11 +8,7 @@ using System.Xml.Linq;
 
 namespace WpfApp1
 {
-    //Create two enums for use across your application:
-    //public enum HouseholdSkill { Cooking, Cleaning, Laundry, Gardening, ChildCare }
-    //public enum DeliveryMode { Walking, Driving, Flying }
-    //Ensure these are implemented and used appropriately within the derived robot
-    //classes.
+   
 
     public enum HouseholdSkill
     {

@@ -20,20 +20,26 @@
         <Label Content="Filter" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Top"  FontSize="20" Margin="80,13,0,0"/>
         <Label Content="Robot List" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="20" Margin="0,13,0,0"/>
         <Label Content="Robot Details" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="20" Margin="100,13,0,0"/>
-        <RadioButton Content="All Robots" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,10,0,0"/>
+        <RadioButton   Content="All Robots" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,10,0,0"/>
         <RadioButton Content="House Hold" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,40,0,0"/>
         <RadioButton Content="Delivery" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,70,0,0"/>
         <!--adding images -->
         <!--Image Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,0" Width="120" Height="120" Source="deivery-robot.png"/-->
-        <ListBox x:Name="Robotlist" Grid.Column="1" Margin="0,70,0,0" Grid.RowSpan="3" />
-        <ListBox Name="robotName" Grid.Column="0" Grid.ColumnSpan="2" Margin="0,70,298,0" Grid.RowSpan="3"  />
+        <ListBox Name="Robotlist" Grid.Column="1" Margin="0,70,0,0" Grid.RowSpan="3" />
+        <ListBox Name="RobotDetails" Grid.Column="2" Margin="0,70,0,0" Grid.RowSpan="3" /> 
+        <!--Apply filtering to the radio buttons so that only robots of the type selected are 
+displaye -->
 
-       
+
+
+
+
+
         <TextBlock Text=" " Grid.Row="1" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,0" Width="219" />
         <TextBlock Text=" " Grid.Row="1" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,50,0,0" Width="219" />
         <TextBlock Text=" " Grid.Row="1" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,100,0,0" Width="219" />
 
-        <Button Content="Charge " Grid.Row="2" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="44,0,0,0" Width="100" Height="30" Background="Purple"/>
+        <Button Content="Charge " Grid.Row="2" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="44,0,0,0" Width="100" Height="30" Background="Purple" Click="Button_Click"/>
 
 
 
